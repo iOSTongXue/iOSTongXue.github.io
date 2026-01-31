@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iOS同学//12星座性格解析日历//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:星座
+BEGIN:VEVENT
+UID:aries-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490321
+DTEND;VALUE=DATE:19490420
+RRULE:FREQ=YEARLY
+SUMMARY:白羊座♈ 性格解析
+DESCRIPTION:核心特质：行动力强、直率勇敢、充满竞争意识\n\n性格详情：白羊座是黄道第一宫，象征生命的原始驱动力，天生具有开拓精神，喜欢挑战权威和尝试新事物。性格直来直往，厌恶虚伪，但容易因急躁而冲动行事。在团队中常扮演“先锋者”角色，不过缺乏耐心，可能忽视细节。\n\n优势：热情积极、勇于突破、执行力出色\n\n弱点：自我中心、缺乏共情能力、易怒 | 订阅来自【公众号：iOS同学】
+COLOR:FF5733
+END:VEVENT
+BEGIN:VEVENT
+UID:taurus-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490420
+DTEND;VALUE=DATE:19490521
+RRULE:FREQ=YEARLY
+SUMMARY:金牛座♉ 性格解析
+DESCRIPTION:核心特质：务实稳定、感官敏锐、重视物质安全\n\n性格详情：金牛座由金星守护，注重生活品质和实际利益。做事循序渐进，具有强大的耐力，但抗拒突发变化。对美食、艺术有独特品味，却可能因固执而拒绝尝试新事物。理财能力出众，不过消费易走极端。\n\n优势：沉稳可靠、耐力十足、理财有方\n\n弱点：懒惰享乐、占有欲强、思维僵化 | 订阅来自【公众号：iOS同学】
+COLOR:FFC300
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490521
+DTEND;VALUE=DATE:19490622
+RRULE:FREQ=YEARLY
+SUMMARY:双子座♊ 性格解析
+DESCRIPTION:核心特质：好奇心强、思维敏捷、适应力出众\n\n性格详情：双子座由水星守护，象征信息的传递者。兴趣广泛，擅长快速学习新技能，但缺乏深度钻研的耐心。社交中幽默风趣，能轻松融入不同群体，却可能因“双面性”显得不够真诚。思维跳跃，常同时处理多任务。\n\n优势：机智灵活、社交力强、学习能力突出\n\n弱点：浮躁善变、缺乏原则、承诺恐惧症 | 订阅来自【公众号：iOS同学】
+COLOR:33FF57
+END:VEVENT
+BEGIN:VEVENT
+UID:cancer-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490622
+DTEND;VALUE=DATE:19490723
+RRULE:FREQ=YEARLY
+SUMMARY:巨蟹座♋ 性格解析
+DESCRIPTION:核心特质：情感细腻、保护欲强、念旧依赖\n\n性格详情：巨蟹座由月亮守护，象征家庭与安全感。共情能力出众，擅长照顾他人，但容易因敏感多疑而情绪化。对过去有强烈执念，喜欢收藏旧物，可能因过度保护自我而拒绝改变。社交中被动谨慎，需长时间建立信任。\n\n优势：温柔体贴、共情力强、重视家庭\n\n弱点：过度敏感、逃避问题、控制欲隐蔽 | 订阅来自【公众号：iOS同学】
+COLOR:3357FF
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490723
+DTEND;VALUE=DATE:19490823
+RRULE:FREQ=YEARLY
+SUMMARY:狮子座♌ 性格解析
+DESCRIPTION:核心特质：自信慷慨、渴望关注、具有领导力\n\n性格详情：狮子座的守护星是太阳，象征光芒与创造力。天生具有舞台魅力，擅长调动气氛，但可能过度在意他人评价。内心渴望被认可，会用夸张方式证明自己。重视尊严，对朋友忠诚，却可能因固执而拒绝妥协。\n\n优势：自信大方、领导力强、忠诚讲义气\n\n弱点：虚荣心强、控制欲过剩、易被奉承蒙蔽 | 订阅来自【公众号：iOS同学】
+COLOR:FF33A6
+END:VEVENT
+BEGIN:VEVENT
+UID:virgo-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490823
+DTEND;VALUE=DATE:19490923
+RRULE:FREQ=YEARLY
+SUMMARY:处女座♍ 性格解析
+DESCRIPTION:核心特质：追求完美、逻辑严谨、服务型人格\n\n性格详情：处女座以细致和批判性思维著称，擅长分析问题并制定计划。注重细节到吹毛求疵的程度，常因过度焦虑影响效率。具有强烈的责任感，但可能因挑剔引发人际关系紧张。内心敏感，却习惯用理性掩盖情绪。\n\n优势：细致严谨、责任感强、逻辑清晰\n\n弱点：过度内耗、苛责他人、情感表达障碍 | 订阅来自【公众号：iOS同学】
+COLOR:33FFF6
+END:VEVENT
+BEGIN:VEVENT
+UID:libra-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490923
+DTEND;VALUE=DATE:19491024
+RRULE:FREQ=YEARLY
+SUMMARY:天秤座♎ 性格解析
+DESCRIPTION:核心特质：追求和谐、审美力强、善于权衡利弊\n\n性格详情：天秤座是黄道十二宫中的“外交官”，重视公平与平衡。擅长调解矛盾，但可能因过度在意他人看法而优柔寡断。对美感有独特追求，喜欢优雅的生活方式，却容易陷入选择困难。社交中注重礼节，可能隐藏真实想法。\n\n优势：情商高、善于协调、审美出众\n\n弱点：依赖性强、回避冲突、过度理想化 | 订阅来自【公众号：iOS同学】
+COLOR:B133FF
+END:VEVENT
+BEGIN:VEVENT
+UID:scorpio-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19491024
+DTEND;VALUE=DATE:19491123
+RRULE:FREQ=YEARLY
+SUMMARY:天蝎座♏ 性格解析
+DESCRIPTION:核心特质：洞察力强、极致专注、具有复仇心理\n\n性格详情：天蝎座由冥王星守护，象征死亡与重生。擅长挖掘真相，对人性有深刻认知，但容易陷入偏执。情感强烈，爱憎分明，信任一旦破裂会彻底疏离。具有强大的意志力和资源整合能力，却可能因猜忌导致人际关系紧张。\n\n优势：洞察力强、意志坚定、专注力出色\n\n弱点：报复心重、控制欲强、过度压抑情感 | 订阅来自【公众号：iOS同学】
+COLOR:FF8C33
+END:VEVENT
+BEGIN:VEVENT
+UID:sagittarius-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19491123
+DTEND;VALUE=DATE:19491222
+RRULE:FREQ=YEARLY
+SUMMARY:射手座♐ 性格解析
+DESCRIPTION:核心特质：乐观自由、哲学思维、追求精神成长\n\n性格详情：射手座代表对真理的探索，热爱旅行和学习，厌恶被规则束缚。思维宏观，能快速抓住问题本质，但执行力较弱。社交中幽默随和，却可能因直言不讳得罪人。对人生持开放态度，缺乏持久专注力。\n\n优势：乐观开朗、思维开阔、热爱探索\n\n弱点：理想主义、逃避现实、缺乏边界感 | 订阅来自【公众号：iOS同学】
+COLOR:57FF33
+END:VEVENT
+BEGIN:VEVENT
+UID:capricorn-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19491222
+DTEND;VALUE=DATE:19500120
+RRULE:FREQ=YEARLY
+SUMMARY:摩羯座♑ 性格解析
+DESCRIPTION:核心特质：野心勃勃、自律克制、注重社会地位\n\n性格详情：摩羯座象征世俗成就的攀登者，早熟且现实，善于制定长期目标。表面冷静克制，内心渴望被认可。对权力和资源有强烈掌控欲，但可能因功利主义失去人情味。社交中谨慎保守，需多年积累才能建立信任。\n\n优势：自律性强、目标明确、稳重可靠\n\n弱点：悲观主义、情感压抑、过度追求功利 | 订阅来自【公众号：iOS同学】
+COLOR:33A6FF
+END:VEVENT
+BEGIN:VEVENT
+UID:aquarius-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490120
+DTEND;VALUE=DATE:19490219
+RRULE:FREQ=YEARLY
+SUMMARY:水瓶座♒ 性格解析
+DESCRIPTION:核心特质：独立思考、革新精神、重视群体价值\n\n性格详情：水瓶座由天王星守护，代表突破传统的创新者。追求独特的生活方式，反感权威和教条。思维前瞻，关注人类共同议题，却可能忽视身边人的情感需求。社交中友善却疏离，需要大量个人空间。\n\n优势：独立创新、思维前瞻、友善包容\n\n弱点：情感冷漠、叛逆极端、脱离实际 | 订阅来自【公众号：iOS同学】
+COLOR:A633FF
+END:VEVENT
+BEGIN:VEVENT
+UID:pisces-personality-iOSTongXue@163.com
+DTSTART;VALUE=DATE:19490219
+DTEND;VALUE=DATE:19490321
+RRULE:FREQ=YEARLY
+SUMMARY:双鱼座♓ 性格解析
+DESCRIPTION:核心特质：想象力丰富、慈悲包容、易受环境影响\n\n性格详情：双鱼座由海王星守护，象征梦想与灵性。具有艺术天赋和治愈力，但容易沉溺于幻想而逃避现实。同理心强到可能吸收他人情绪，需警惕被利用。生活缺乏条理，但关键时刻常凭直觉做出正确选择。\n\n优势：想象力丰富、共情力强、富有治愈力\n\n弱点：自我欺骗、缺乏边界、意志力薄弱 | 订阅来自【公众号：iOS同学】
+COLOR:FF3333
+END:VEVENT
+END:VCALENDAR

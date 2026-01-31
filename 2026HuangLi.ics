@@ -1,0 +1,2563 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iOS同学//2026黄历//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-APPLE-CALENDAR-COLOR:#00DE6D
+X-WR-CALNAME:2026年万年历
+BEGIN:VEVENT
+UID:56f55ad0-741a-421a-a8aa-d149fdb41ff5
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,床栖,厨灶莫相干胎神在外西南停留7天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:ee578dfd-2b6e-4240-b5bc-1bd253ab7c43
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,碓须忌胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:68a62952-e166-42bf-abec-eb1c2adb03b0
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,厕道莫修移,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:dca9c988-8c9f-4101-a3a6-562831b1ee3e
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n房床若移整,火炉休要动,厨灶莫相干胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a069633c-de3a-4594-bad7-5b6c846a9089
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n占在门,大门修当避,厨灶莫相干胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9a9fc540-2697-4dd1-b574-6fb6404832aa
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,鸡栖,厨灶莫相干胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:dd914235-0013-4d3a-a884-0e83369de851
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,床栖胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac8ce57-c1e8-4925-aeaf-74636b803ef5
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,碓须忌,厨灶莫相干胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8576687a-c726-457f-ac7c-0f9c2ccb08e9
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n破\n\n【胎神】\n房床若移整,厕道莫修移,厨灶莫相干胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:80320210-3eae-4ced-863b-956bfa445c79
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n危\n\n【胎神】\n占在门,火炉休要动,厨灶莫相干胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:21821331-c23f-42ee-914f-f21c64afd262
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,大门修当避,厨灶莫相干胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:39b35426-2489-4d62-a416-011c1e1b9445
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,鸡栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2b70c6dd-44a6-4eae-af53-77142b96d2f8
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,床栖,厨灶莫相干胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:efd8bb46-e9b7-4e6d-a4da-ffaeacc6a462
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,碓须忌,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3a783667-65ae-4cc3-ba86-63e4b65b36e7
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n占在门,厕道莫修移,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:49388d01-97ba-4178-a0d7-bed5900fd451
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,火炉休要动,厨灶莫相干胎神在外正北停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:102776df-1c55-4b0b-b1e3-bb6f573172d7
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,大门修当避胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3f700777-c68c-4aef-8bd9-b58bfb69f945
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,鸡栖,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b955a9a2-226d-49d7-a78b-8234111c017a
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n定\n\n【胎神】\n房床若移整,床栖胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:95714791-8e0c-4125-8937-9c59f738078c
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n执\n\n【胎神】\n占在门,碓须忌,床栖胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:acad6160-9d6e-4d69-832e-92dc4526f454
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,厕道莫修移,床栖胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:80f737e8-b754-40eb-831e-8db1e80e4e9c
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,火炉休要动,床栖胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b1cdf9fc-ecf3-47bd-a7e3-02fa83885229
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,大门修当避,床栖胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bb986a-2428-4c11-be0c-5224cb6db0b2
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n房床若移整,鸡栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1d219e9f-257d-4075-b5c0-3058974e34a3
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n占在门,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c9038122-3513-460a-8dbe-c436d2cbef89
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,碓须忌,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7b7337d0-1c06-477e-b98e-5ba4971225a7
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,厕道莫修移,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd5bf9b-f581-4076-b65f-3e05fb1c4bc4
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,火炉休要动,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b39ed857-6f87-416c-b5a7-25c8f3e64426
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n满\n\n【胎神】\n房床若移整,大门修当避胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2e986154-9f0d-4312-b5b6-acf2b4722937
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n平\n\n【胎神】\n占在门,鸡栖,床栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0eeca1d3-c008-4168-92cb-ee878cf4108e
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,床栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8c99fd97-bfa4-436d-bd0f-9c38f409d6af
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,碓须忌,床栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:71f6b6fa-f42e-42b6-bb93-46bbcca0918b
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,厕道莫修移,床栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:23710017-2937-4e0d-96c3-0f74e0767855
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n求医.赴考.祭祀.馀事勿取\n\n【忌】\n动土.出行.移徙.开市.修造\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n房床若移整,火炉休要动胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a80db0c8-cf19-4c16-9626-3a3f6df7e556
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n占在门,大门修当避,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:bb7b4260-1a40-4e21-a8b0-edc378086b0c
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,鸡栖,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a91d17b2-5fce-4595-850b-fdde35aa4620
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd67516-b3eb-451c-aae1-030a4e8a1f37
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,碓须忌,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:be072a77-d515-4f87-8cda-bc27fa45acd0
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:468d9310-668a-4e02-bf61-5f2246886e14
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n建\n\n【胎神】\n占在门,火炉休要动,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9ec9112d-fae0-41b2-8c54-b6272f3812ce
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,大门修当避,床栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:33f74285-3dcf-423d-944e-5dee3edd089d
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,鸡栖,床栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a05e8880-651d-47e1-af97-9056ce8d84ce
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,床栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:abd02d5c-406d-41f5-a96f-ec20a3d3f2b9
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n房床若移整,碓须忌胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:83938f89-fa19-443a-9584-bf3b581894ec
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n占在门,厕道莫修移,床栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cf93cb39-58db-4975-9ebf-d0e4f0213a7c
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,火炉休要动,床栖胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cd0eedce-a89d-4e07-87d6-b0def6f87f38
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,大门修当避,床栖胎神在外东南停留6天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb8881f-c294-4222-ad27-331c0b6ccdf0
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,鸡栖,床栖胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f570e6-67d9-40ae-9ee4-e13eba84608e
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n收\n\n【胎神】\n房床若移整,床栖胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a1ef709a-4022-467c-9d29-9f0abf2ac2f0
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n开\n\n【胎神】\n占在门,碓须忌,床栖胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8578f077-1b12-473f-b423-f255196d89b5
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,厕道莫修移,床栖胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d7f3deab-c353-4a45-ad20-d9c3a97beec8
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,火炉休要动,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7d86aee6-900e-4444-85ea-ef964ce2507a
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,大门修当避,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:798b128f-203f-42fd-9b3e-96091dae4a39
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n房床若移整,鸡栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:62713487-5ad5-425a-979c-f4565ce26cfe
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n占在门,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:65002072-981a-4161-8ec3-f175abd22c0b
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,碓须忌,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:01af3fd8-443b-4449-a78c-b7964381ed35
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,厕道莫修移,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:96944dcc-d3ca-4c79-941e-8469fc508211
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,火炉休要动,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a539d098-40e6-4f04-9db9-c443f8582cd3
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n危\n\n【胎神】\n房床若移整,大门修当避胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c4fe0732-f950-4d65-9a2d-53654b168d81
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n成\n\n【胎神】\n占在门,鸡栖,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a09386d0-04cb-4992-9db8-bc53806050fa
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n收\n\n【胎神】\n碓磨莫移动,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5a728c3c-a32c-424a-b678-b47cf2ccd3b5
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,碓须忌,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9df049ea-80d1-4f5d-9e25-c40194c89f8f
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,厕道莫修移,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f3cef3ae-64a7-410f-b7da-fc6febae85e4
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,火炉休要动胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d9bb4ded-ca9a-40ce-b272-4e87d26cc2e3
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n占在门,大门修当避,床栖胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:18e1fe5a-ebeb-421c-9509-873feb53f05f
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,鸡栖,床栖胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e5d4482c-95da-4960-b93c-a43e346cd046
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,床栖胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:12b0d80a-29cf-435a-9adb-094b68a5a4c8
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,碓须忌,床栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1da121d1-7c4b-4d2c-81e2-ad9d62a0780a
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n定\n\n【胎神】\n房床若移整,厕道莫修移胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9151e775-3d64-4e08-8ea4-300ba3824455
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n执\n\n【胎神】\n占在门,火炉休要动,床栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:545c0871-f751-40bf-8dfa-cf79dc7e1e50
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,大门修当避,床栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:308e12ef-9aec-4647-9c46-2f015a51cbf9
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,鸡栖,床栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8440a6b7-dd4b-4760-bd09-909a611d58b6
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,床栖胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4e9dfda6-d799-4c9f-bc0c-ca0103b68b76
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n房床若移整,碓须忌胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b3d5b3a8-8458-4608-8158-07cf14b2d050
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n占在门,厕道莫修移,床栖胎神在外正北停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:649682cf-c96d-4364-8a58-8f63fd882ffd
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,火炉休要动,床栖胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c6106ad2-4134-486b-b086-2d06b8eaacac
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,大门修当避,床栖胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd767af-a94c-48ba-8458-d6fd24fdfe0b
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,鸡栖,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c58addad-fe7b-4ddf-aae8-adba6f228f5b
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n满\n\n【胎神】\n房床若移整,床栖,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:fcb85e1a-ce3b-473e-a0bb-8f93fc88e8af
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n平\n\n【胎神】\n占在门,碓须忌胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e8765006-be48-474c-936d-4f8cea244c92
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,厕道莫修移,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e2ff0fc0-6671-4063-b907-7f3455cbad43
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,火炉休要动,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:07da0b78-d696-4cef-b722-f07ca1dde0df
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,大门修当避,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f0584f7d-845f-4997-96a9-c752623f0930
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n房床若移整,鸡栖,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d1bfcd-8371-435c-bef7-e3b0b5902c8a
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n占在门,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c1397601-cf38-4c41-a2ed-017853df018b
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n碓磨莫移动,碓须忌,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:68696f03-507a-468d-9b07-3d01f1f39962
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,厕道莫修移,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:02acdc9c-c4d8-4412-baf3-d9863c51e6c2
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n闭\n\n【胎神】\n仓库忌修弄,火炉休要动,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8eca3863-632b-4cf6-88fe-34b8181f30a7
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n建\n\n【胎神】\n房床若移整,大门修当避,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0a677e-3766-486b-9063-cafb5c09fc8b
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n除\n\n【胎神】\n占在门,鸡栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d473d5-e7f8-4ec8-b5c6-9590115dcc3c
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n满\n\n【胎神】\n碓磨莫移动,床栖,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d16178ff-fc04-487c-8f8d-f0945fb7bc6f
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n平\n\n【胎神】\n厨灶莫相干,碓须忌,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5b95a75a-e437-4d29-ad99-2e1459b15c61
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,厕道莫修移,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:87247588-3ede-4254-b43c-22cdde73b7ea
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n房床若移整,火炉休要动,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb9370f-2959-40ca-b818-f7553ad60a26
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n占在门,大门修当避胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f1881902-e39c-4d0d-b31f-e9fbfb5aca42
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,鸡栖,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c8a8edbb-beda-4cbd-bab7-7d2045d3eb68
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,床栖,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cd3dd0cd-b650-4d8f-9cfd-f0a1eb2f8cff
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,碓须忌,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0be1aea4-85d9-41fc-b28d-fff96e17cdb6
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n收\n\n【胎神】\n房床若移整,厕道莫修移,占在门胎神在外东北停留6天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:b43dff68-6d8a-43b7-901c-980a150a44be
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n开\n\n【胎神】\n占在门,火炉休要动胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8f2109de-67d7-4925-8384-43b7c465a698
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,大门修当避,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:83b586a2-1548-4109-ac2f-c671e9cf6ec6
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,鸡栖,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:81383a82-7d51-4c23-8da2-dc64f98fc31d
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,床栖,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7f407e0d-b65b-444e-8431-253cce9c375e
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n房床若移整,碓须忌,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3f687ab3-3968-4f7a-9e77-76d450ffb731
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n占在门,厕道莫修移胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2828b1c1-3f03-40f1-bc77-9adb2b48df0b
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,火炉休要动,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c482a1cd-2a3d-456c-babc-19fdf93e2497
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,大门修当避,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7b9c8b51-de43-48ad-9b5e-f7f77fd7a0b6
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,鸡栖,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:22b8cb59-afce-4506-bd7c-713623ab7a6c
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n危\n\n【胎神】\n房床若移整,床栖,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1ff220df-0be5-4c05-99d2-8afdd332fa41
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n成\n\n【胎神】\n占在门,碓须忌胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:297408b8-435f-441f-840e-63452f5512dc
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n收\n\n【胎神】\n碓磨莫移动,厕道莫修移,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5742b136-119a-4225-b6b7-5eda0acca747
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,火炉休要动,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:01c1a8d5-b1a4-4d08-929f-6897661e579c
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n闭\n\n【胎神】\n仓库忌修弄,大门修当避,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c00cc1ea-85d3-4ab4-b81a-a472d34d0154
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n房床若移整,鸡栖,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:69d7ddc1-b1e9-41ff-ab73-a78d03c14f71
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n占在门,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:dd05e538-8772-48d8-861b-7c9b7511addf
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n碓磨莫移动,碓须忌,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f37b92c5-d242-45a4-bc3b-0befc7274dd7
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n平\n\n【胎神】\n厨灶莫相干,厕道莫修移,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f7c32cb8-7ac5-45d5-bdf4-ea8e9ac1c732
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,火炉休要动,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8bae823d-9a5e-4db2-ba38-664c1194c7d5
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n执\n\n【胎神】\n房床若移整,大门修当避,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3141a8-c8f5-4642-b953-8719e1a481a3
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n破\n\n【胎神】\n占在门,鸡栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8c3441a8-eb34-4d16-ae20-9ec7376440f5
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n危\n\n【胎神】\n碓磨莫移动,床栖,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3ad87547-103c-4ff4-8d37-dedc7a41226c
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n成\n\n【胎神】\n厨灶莫相干,碓须忌,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea92d73-999b-4eaf-8c1c-38b97624af07
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n收\n\n【胎神】\n仓库忌修弄,厕道莫修移,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:800a8334-5193-4956-94e7-009310fd3aa4
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n房床若移整,火炉休要动,占在门胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8188f2c9-3548-4c36-9c65-6f1af40302a0
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n占在门,大门修当避胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d0bc6338-c970-4995-a9c6-3e6d7934bbf7
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,鸡栖,占在门胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:817782ef-3ad8-4686-8527-7501ba8e3220
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,床栖,占在门胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:95a67cda-3590-4e04-9cd4-f6d691fa5cb4
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,碓须忌,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc9d16c-c655-4677-a450-9bc7a5940969
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n满\n\n【胎神】\n房床若移整,厕道莫修移,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6d9fe1cd-f48e-4e8c-b00e-b853f9acb0bf
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n平\n\n【胎神】\n占在门,火炉休要动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:05cb9d74-f33f-4350-9313-e953b2b195aa
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,大门修当避,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:65fbaee5-6c2d-466f-9d5f-cd454d8847aa
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,鸡栖,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3018f102-1b9e-4af5-9c78-d9e877127f40
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,床栖,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:73de06bc-08ab-4904-940b-9ae1861c3119
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n房床若移整,碓须忌,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b1484e47-0ccc-4773-9d33-fca88f1d6423
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n占在门,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b89dd47a-121f-4fc8-a8e6-2bb4e218f5c2
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n碓磨莫移动,火炉休要动,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6795e62e-9e55-49a2-b929-88678c556101
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,大门修当避胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ed5341-d988-42f2-aa90-c09d58b11544
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n闭\n\n【胎神】\n仓库忌修弄,鸡栖,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:35d0a073-f6b6-40e3-80eb-8bb763a99097
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n建\n\n【胎神】\n房床若移整,床栖,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:86805dae-5239-4335-a0f1-8032cdd73fbe
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n除\n\n【胎神】\n占在门,碓须忌,厨灶莫相干胎神在房内北停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:8b080c50-2f77-4939-bc7d-bdf9f89235f5
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n满\n\n【胎神】\n碓磨莫移动,厕道莫修移,厨灶莫相干胎神在房内北停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:c81c59c6-400b-439f-9209-574fb0cb3277
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n平\n\n【胎神】\n厨灶莫相干,火炉休要动胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:01366a96-167a-4b9e-80a2-58194d546822
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,大门修当避,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8d6ad0bb-abce-4b79-b2a2-24f5996f5c5d
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n房床若移整,鸡栖,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:48c6afb4-2e7c-41cd-8152-0ada7a234775
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n占在门,床栖,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf181fa-a232-47c3-ac76-790b612838ee
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n碓磨莫移动,碓须忌,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:63ee8e43-eb98-4eb4-a216-0dc258f388f3
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n成\n\n【胎神】\n厨灶莫相干,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:324fe9fd-5ae9-462d-b231-401022afac5a
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n收\n\n【胎神】\n仓库忌修弄,火炉休要动,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe456a5-5414-4e57-aa84-0cc538054319
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n开\n\n【胎神】\n房床若移整,大门修当避,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f22691bb-1865-474e-b7d2-11a37eb36c03
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n闭\n\n【胎神】\n占在门,鸡栖,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:494066bb-ac69-422b-8320-b882175af1c2
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n建\n\n【胎神】\n碓磨莫移动,床栖,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b065b018-eb0a-4e47-8fd7-a287530bb724
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n除\n\n【胎神】\n厨灶莫相干,碓须忌胎神在房内东停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:59c0fee3-5afe-482c-a2e2-a74ebd14e0c5
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n满\n\n【胎神】\n仓库忌修弄,厕道莫修移,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5322296f-219e-445c-8e8f-f1ca4b795853
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n房床若移整,火炉休要动,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b39c58ce-bee6-4f85-bd99-97f180b589d7
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n占在门,大门修当避,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2b37945f-649f-4093-b0db-14a9ab5a3d59
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n碓磨莫移动,鸡栖,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d29a603c-d4d1-4f17-95e7-706ce10967b2
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n执\n\n【胎神】\n厨灶莫相干,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b92b64fc-d724-4733-af8a-0e3f6d8b7ae1
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n破\n\n【胎神】\n仓库忌修弄,碓须忌,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:362b5fd1-bed4-4a0f-9cbb-d1a2e48e67e1
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n危\n\n【胎神】\n房床若移整,厕道莫修移,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8f14f418-5ff3-47ea-a8d3-33d36172e635
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n成\n\n【胎神】\n占在门,火炉休要动,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:57e343fa-5922-40b2-bf39-55388b0319cb
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n收\n\n【胎神】\n碓磨莫移动,大门修当避,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ef5e84-b36d-439c-939a-dcda547bc2e0
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,鸡栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7e4139c5-a50d-4c7d-8dc6-e1c03a7a75dc
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n闭\n\n【胎神】\n仓库忌修弄,床栖,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2365e60a-e02f-4169-a76f-9b0292034709
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n房床若移整,碓须忌,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:aac55c7e-f2d0-478e-a1bd-805cc481b714
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n占在门,厕道莫修移,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:32a9c6d7-94bc-43e3-a8b2-d0b9d676a1c7
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n碓磨莫移动,火炉休要动,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a1a1f1ec-159d-4f7d-8eff-7e8a1f5c18a3
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n平\n\n【胎神】\n厨灶莫相干,大门修当避,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:987285a2-8246-4674-8aa0-53bbbb991f9c
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,鸡栖,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d16bdb92-16b4-48e7-802f-0a34ad337b3b
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n执\n\n【胎神】\n房床若移整,床栖,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8c0bad2c-6f31-41a4-814b-5536bede8329
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n破\n\n【胎神】\n占在门,碓须忌,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6315e565-ebcc-47d8-840c-d0eee9297928
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n危\n\n【胎神】\n碓磨莫移动,厕道莫修移,孕身胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:fab4203f-bfe7-401d-ac2f-020487afe1e2
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n成\n\n【胎神】\n厨灶莫相干,火炉休要动,孕身胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e70d5ad5-3a08-49a7-8eed-6994b2f62159
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n收\n\n【胎神】\n仓库忌修弄,大门修当避,孕身胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:04e85325-80fa-4af7-813f-670983a51d29
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n房床若移整,鸡栖,孕身胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e570f706-e372-4ac0-bb6d-e21e96035844
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n占在门,床栖,孕身胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:06d68587-5c6d-42f8-943c-9265342babd3
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n碓磨莫移动,碓须忌,孕身胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ca3cc836-1d98-4a2e-bab1-26fbe7a3618f
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n除\n\n【胎神】\n厨灶莫相干,厕道莫修移,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a0648c69-ed55-4b27-88bb-9e03d6af44fb
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n满\n\n【胎神】\n仓库忌修弄,火炉休要动,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:24e46d56-acda-438c-9390-005e5d6bb77e
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n平\n\n【胎神】\n房床若移整,大门修当避,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b12609bc-925d-4aa1-9297-1a73c3969faf
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n定\n\n【胎神】\n占在门,鸡栖,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b45e0529-b524-45a4-918a-ee3fc4d074ea
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n执\n\n【胎神】\n碓磨莫移动,床栖,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:962a462c-d089-442f-92a3-c1c77d9e544f
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n破\n\n【胎神】\n厨灶莫相干,碓须忌,孕身胎神在外西南停留7天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3ab04f-ca48-4e1f-b67a-8899666f4367
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n危\n\n【胎神】\n仓库忌修弄,厕道莫修移,孕身胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f82da5e0-b33e-41bd-ab81-cc1f97497533
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n房床若移整,火炉休要动,孕身胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:fecd7eb9-7a7d-4259-9e5f-f5e71dcc20e3
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n占在门,大门修当避,孕身胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:87caed2c-a4d9-4f27-a3c7-80560e36e03e
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,鸡栖,孕身胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:912fb56f-d708-4dc1-825e-b8b34676aef0
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n开\n\n【胎神】\n厨灶莫相干,床栖,孕身胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cb48d470-c8f8-41fb-82bd-9ebc0e364c44
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n闭\n\n【胎神】\n仓库忌修弄,碓须忌,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e4608038-197b-4290-81d2-b1670f035f50
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n建\n\n【胎神】\n房床若移整,厕道莫修移,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea1dfe5-a8bd-4914-9ba3-061468fac70e
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n除\n\n【胎神】\n占在门,火炉休要动,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:30514b3b-3166-43a9-bee2-c704ff101c8d
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n满\n\n【胎神】\n碓磨莫移动,大门修当避,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:731882eb-479e-4168-be5b-fdcb8b799573
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n平\n\n【胎神】\n厨灶莫相干,鸡栖,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:684883b8-aa42-4112-9207-fed80e2d0db3
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,床栖,孕身胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:75f9ec27-76c1-46ba-b375-1bd1837b749c
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n房床若移整,碓须忌,孕身胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ecdee071-73e5-4358-852e-ab72102b6a16
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n占在门,厕道莫修移,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:33e33e13-5ae1-47d8-807c-950290b006af
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n碓磨莫移动,火炉休要动,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a7339a-793b-416d-b46d-eb7c4b541fd9
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n成\n\n【胎神】\n厨灶莫相干,大门修当避胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e91458c4-f7d1-417b-8031-5cf2150f78f4
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n收\n\n【胎神】\n仓库忌修弄,鸡栖,厨灶莫相干胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9c41fcea-1e9e-4181-bc89-065d3f6baa00
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n开\n\n【胎神】\n房床若移整,床栖,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:514a99aa-3cc8-4a6c-84d9-5c2e77415ff6
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n闭\n\n【胎神】\n占在门,碓须忌,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d58a37c9-9fdc-4953-8aad-a1b1ace201dd
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n建\n\n【胎神】\n碓磨莫移动,厕道莫修移,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c219fc48-15b1-4655-adb9-dc7afb63b22c
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n除\n\n【胎神】\n厨灶莫相干,火炉休要动胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:708b1202-b221-4c72-a1df-41977912cb42
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n满\n\n【胎神】\n仓库忌修弄,大门修当避,厨灶莫相干胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:795a130e-97b3-42fe-acf0-e9a5a6536a9c
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n房床若移整,鸡栖,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0e34c6c0-fa4f-45a8-8ec6-3c191f0de3ca
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n占在门,床栖,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8ad259d2-ea91-4ce5-bda9-6e3d5e32a6f4
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n碓磨莫移动,碓须忌,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:63098807-1b61-4aba-8c1d-fe39770cc84c
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n破\n\n【胎神】\n厨灶莫相干,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0bf1160e-5eae-4450-8f98-533b1c46cce8
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n危\n\n【胎神】\n仓库忌修弄,火炉休要动,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1312483d-4206-42b9-a81e-3dbdc8b4b7ef
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n成\n\n【胎神】\n房床若移整,大门修当避,厨灶莫相干胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5448bc7b-1900-4c26-b664-0562e2ef3a58
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n收\n\n【胎神】\n占在门,鸡栖,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b524d2fd-f3a8-4739-8ec2-dd3920868f43
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,床栖,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0a813ae9-97f3-4fca-8f46-5e60f05530b6
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n闭\n\n【胎神】\n厨灶莫相干,碓须忌胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1d8d0a99-f53e-4618-a4fb-bf7195899b7c
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n建\n\n【胎神】\n仓库忌修弄,厕道莫修移,厨灶莫相干胎神在房内东停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:924f705d-624f-47ef-b67e-3c75e3b53bf6
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n房床若移整,火炉休要动,厨灶莫相干胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:408a1618-c5e4-4ca4-8395-0cdf6565a57e
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n占在门,大门修当避,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d71faf20-bb6f-4f2b-8755-344d62f58784
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,鸡栖,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ca50cb34-40ad-4a0b-b9ae-0f1f8f80457b
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,床栖胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:bf0d2992-bbca-4586-8ddc-17f773067892
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n定\n\n【胎神】\n仓库忌修弄,碓须忌,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ad218085-2ad2-4070-bb75-f2f589bf1768
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n执\n\n【胎神】\n房床若移整,厕道莫修移,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:514aec61-7fb8-4adb-8435-046dc42c82a4
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n破\n\n【胎神】\n占在门,火炉休要动,厨灶莫相干胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4140f2d7-ba2c-45cd-b0f0-6f241639e5ea
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n危\n\n【胎神】\n碓磨莫移动,大门修当避,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:630b766b-8788-4e55-97d5-645c17fe0082
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n成\n\n【胎神】\n厨灶莫相干,鸡栖胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe04514-b7c2-4ae0-8c79-e117c89d540a
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n收\n\n【胎神】\n仓库忌修弄,床栖,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c754ff-431a-4109-973c-8c3ea573b599
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n房床若移整,碓须忌,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a882565a-c5e8-4c5a-b271-869bf14e7f7a
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n占在门,厕道莫修移,碓磨莫移动胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6afd13d5-e0c3-4484-8884-ae9f2b18de3d
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n碓磨莫移动,火炉休要动胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c770ec84-1890-407e-9680-fb88e5075d92
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n除\n\n【胎神】\n厨灶莫相干,大门修当避,碓磨莫移动胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9ffc79b8-0f94-498d-86f2-de36c4c2e766
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n满\n\n【胎神】\n仓库忌修弄,鸡栖,碓磨莫移动胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:335f72f6-cbe0-48c7-8349-78e2c87e0d7f
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n平\n\n【胎神】\n房床若移整,床栖,碓磨莫移动胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7cae18a6-4c4f-441a-a16b-31b807ef556d
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n定\n\n【胎神】\n占在门,碓须忌,碓磨莫移动胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:19d49aab-f6cd-464d-ae01-ec83615d7b36
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n执\n\n【胎神】\n碓磨莫移动,厕道莫修移胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:de785445-63f1-4820-b41a-7cbd162ccf31
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n破\n\n【胎神】\n厨灶莫相干,火炉休要动,碓磨莫移动胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1d12015c-a8a8-4107-aad9-e444d1281bdc
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n危\n\n【胎神】\n仓库忌修弄,大门修当避,碓磨莫移动胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b9bf930e-0a6f-48b6-b24d-c77e577a6050
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n房床若移整,鸡栖,碓磨莫移动胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ce633b38-9db0-426e-a612-fd702eecb20e
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n占在门,床栖,碓磨莫移动胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0365dd4a-ea4a-4576-b10f-0d9fbf15942c
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,碓须忌胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:65279e91-ad26-4190-af3b-427d5147c5d5
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n闭\n\n【胎神】\n厨灶莫相干,厕道莫修移,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:eeb48f8a-789e-4fd0-9a63-cec4f419ff45
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n建\n\n【胎神】\n仓库忌修弄,火炉休要动,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0c31cf12-b9bd-4b80-a4cf-e052e7e43fde
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n除\n\n【胎神】\n房床若移整,大门修当避,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:32a80460-ffd2-48a7-b418-d5357d49fa5b
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n满\n\n【胎神】\n占在门,鸡栖,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5c7a41-66c3-481d-b526-918cc6cde40b
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,床栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c6f94068-7614-4e13-860f-cf4eba82c9ab
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,碓须忌,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:616304b3-f1cd-44e4-9709-224156ea3fce
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,厕道莫修移,碓磨莫移动胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:aac41ec5-b6de-42ff-bfb2-7002dbb6d5b9
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n房床若移整,火炉休要动,碓磨莫移动胎神在外正南停留2天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:f4e88ded-0da5-4acb-9b20-471995f8cd69
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n占在门,大门修当避,碓磨莫移动胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:304f03ae-9e96-4a3a-acd8-6a3ff7eb2a6c
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,鸡栖胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a7e402d7-7124-4839-8e98-073ef1e86d54
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,床栖,碓磨莫移动胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:813baeb0-9d98-46d2-b1d7-662161783b32
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,碓须忌,碓磨莫移动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:060e8e68-302b-45a5-9e5e-db2c73745c13
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n开\n\n【胎神】\n房床若移整,厕道莫修移,碓磨莫移动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5640a0d9-56b8-43f5-8c8b-af1a3ad2b722
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n闭\n\n【胎神】\n占在门,火炉休要动,碓磨莫移动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4843ba48-1cb7-41c6-884d-def7090aabe8
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n建\n\n【胎神】\n碓磨莫移动,大门修当避胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3e4c3c02-2a39-4da1-bfca-75757bc579bc
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n除\n\n【胎神】\n厨灶莫相干,鸡栖,碓磨莫移动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:049902a3-613d-4e8d-827b-dd5703dc3ed6
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n满\n\n【胎神】\n仓库忌修弄,床栖,碓磨莫移动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d204ab4b-d025-4d1b-ab84-5956cb435334
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n房床若移整,碓须忌,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3c420a02-e42a-4052-a6ca-9c7ac11c96e6
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n占在门,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8b323fe5-9739-4d52-a2d7-1c2b0889ffb3
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n碓磨莫移动,火炉休要动,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4cd8439e-5dbd-4712-81b1-6dd8f9969f01
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n破\n\n【胎神】\n厨灶莫相干,大门修当避,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b650e70b-ae94-42a8-9e77-8a70202d99b6
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n危\n\n【胎神】\n仓库忌修弄,鸡栖,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ab765a98-3a12-47ff-b341-5c1433719535
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n成\n\n【胎神】\n房床若移整,床栖,厕道莫修移胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6366ec6d-be8b-44a6-b3fc-947a581ebf74
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n收\n\n【胎神】\n占在门,碓须忌,厕道莫修移胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:35dc494e-3926-4376-b11f-23c7e4e3658f
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,厕道莫修移胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6bdb2f55-3e3d-437b-9f60-346ffac4b6af
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n闭\n\n【胎神】\n厨灶莫相干,火炉休要动,厕道莫修移胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d93150f8-1e10-4e70-aaa3-0e96ef0adf15
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n建\n\n【胎神】\n仓库忌修弄,大门修当避,厕道莫修移胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e1ed07-1a59-4c98-998f-8403a13f4892
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n房床若移整,鸡栖,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2218397b-cfd7-4fb9-93ca-4b7414a565ed
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n占在门,床栖,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d3e2a5b1-0152-4e3f-a290-3051bd62bb11
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,碓须忌,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:731d2614-6a85-4873-9b54-e387ea9855af
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:84c2b156-3c4f-49eb-8ca0-bad7df482ba6
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,火炉休要动,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:17cd6e54-c61b-4461-a536-eb5496a98cf4
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n破\n\n【胎神】\n房床若移整,大门修当避,厕道莫修移胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4e05a7bc-2349-49d9-9788-b416a15c0632
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n危\n\n【胎神】\n占在门,鸡栖,厕道莫修移胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0ae3fc8a-4e38-40dd-95ac-d4ee2631a85d
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,床栖,厕道莫修移胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:db8b9589-a34d-408e-8bc3-0c70e720522b
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,碓须忌,厕道莫修移胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2d23adc0-bba7-4a34-ba0b-e82544224dbd
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,厕道莫修移胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:36ccb849-d548-4c53-86b4-85b5544ea27b
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,火炉休要动,厕道莫修移胎神在房内东停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:1808b518-b1de-4344-a2e2-88841cc863f0
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n占在门,大门修当避,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:276c6bee-ca01-4d8a-9391-17fce9bb1294
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,鸡栖,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3eea6455-e394-4311-8d33-e16a717b4630
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,床栖,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:273b73a3-c568-467c-b352-8ff7b3235878
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,碓须忌,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5eec6b89-fef9-4476-b594-afb85b25c3f5
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n定\n\n【胎神】\n房床若移整,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae537d5-f925-4871-b781-0da878ebe178
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n定\n\n【胎神】\n占在门,火炉休要动,厕道莫修移胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:97f6a0a5-ad5e-458b-8092-f0ea452390c2
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n执\n\n【胎神】\n碓磨莫移动,大门修当避,厕道莫修移胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:32a37937-e9ae-4aba-a8eb-f55fdffc5b11
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n破\n\n【胎神】\n厨灶莫相干,鸡栖,厕道莫修移胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a8773ef2-12a2-40e9-8569-77130074deb5
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n危\n\n【胎神】\n仓库忌修弄,床栖,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1978df-f783-4cae-96f0-e724e4c42351
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n房床若移整,碓须忌,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e3bdc213-7bd3-4743-a49e-746a8e16c247
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n占在门,厕道莫修移胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c3922d-217d-491f-a775-b07785b72c00
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,火炉休要动,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cd63921a-dcfe-4316-bb24-dfb80547bf74
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n闭\n\n【胎神】\n厨灶莫相干,大门修当避,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:669b4c4f-b684-4584-b003-b3855317df96
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n建\n\n【胎神】\n仓库忌修弄,鸡栖,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:c5537a35-8abb-40c5-bc67-059d4a31a0ad
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n除\n\n【胎神】\n房床若移整,床栖,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1cbfe09e-1001-4795-8002-06dfb2ff6311
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n满\n\n【胎神】\n占在门,碓须忌胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:edc6a398-5a4e-4e03-936d-4e25ee7bfbd4
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,厕道莫修移,占在门胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0a63b21f-3b26-46b0-9731-3faead07a000
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,火炉休要动,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:09c3382d-186d-4b38-80a6-bc2cd3515e97
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,大门修当避,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:b93a70f2-acc2-4130-a669-10da96f7e76b
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n房床若移整,鸡栖,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:34e27fa3-950c-4e0d-a527-d9179571db37
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n占在门,床栖胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0e2f7de4-9595-43e0-b38a-322d45189425
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,碓须忌,占在门胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb86441-ec84-4600-b3b6-4d7be56e0cbc
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,厕道莫修移,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:95c2319f-2305-4859-923d-7fb440f64f3c
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,火炉休要动,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1ba71771-41bc-4c81-be5e-89f08cda8d53
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,大门修当避,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd9b63a-707b-41de-9c06-54923bad02dd
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n建\n\n【胎神】\n占在门,鸡栖胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8a74e626-4628-49b4-8457-8bf8651975b9
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,床栖,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:30fff811-ed30-459a-9781-d1f575da09ff
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,碓须忌,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:87356160-f815-4149-81ce-dc3b29279b9b
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,厕道莫修移,占在门胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9f36d456-6a9c-4dde-87db-525d47240c61
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n房床若移整,火炉休要动,占在门胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:09687506-6351-40d2-a555-7672edd98fce
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n占在门,大门修当避胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:25bdc2fe-b93c-4d31-b771-56ba4d6cf588
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,鸡栖,占在门胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc4de1e-a025-42fa-9010-72d8d30ef872
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,床栖,占在门胎神在外正西停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:41c49557-3140-4142-8607-2ae1423f5046
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,碓须忌,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f05b0109-9614-4f24-8faa-3093506a82ca
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n收\n\n【胎神】\n房床若移整,厕道莫修移,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6d00e200-4df6-48f3-bb93-cff72ea57877
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n收\n\n【胎神】\n占在门,火炉休要动胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:29a8869e-37e5-4d2a-b2be-47e63dfb74b7
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n开\n\n【胎神】\n碓磨莫移动,大门修当避,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0a1bdf50-7587-4202-bb9c-92d1fe44b789
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n闭\n\n【胎神】\n厨灶莫相干,鸡栖,占在门胎神在外西北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:360e26cc-6260-4777-b460-09aea6b11ef4
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n建\n\n【胎神】\n仓库忌修弄,床栖,占在门胎神在外西北停留6天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:40bc8a1c-2420-4f19-9ede-bef638eb7a54
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n房床若移整,碓须忌,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:2395aa2d-2b7c-44e9-bcb0-c7478b65adbe
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n占在门,厕道莫修移胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7613c0-f273-4132-be58-24aebf7b8831
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,火炉休要动,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:940a9481-d322-4a26-bd2b-71fd4be72b0c
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,大门修当避,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7fadacbc-1ad9-476a-bb7b-576ee5908e18
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,鸡栖,占在门胎神在外正北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8f577e7f-a183-4f4c-bc4b-20f3e6be2809
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n破\n\n【胎神】\n房床若移整,床栖,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:70d4fb7e-d272-4c19-934e-64aaae1dd99b
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n危\n\n【胎神】\n占在门,碓须忌胎神在房内北停留5天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1cfc14-1b6d-4d64-860f-023cbd3785dc
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,厕道莫修移,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d564d71f-54ec-4f16-b8c2-8a03342c82d3
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,火炉休要动,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:cd7c1082-06a3-4efa-ae43-e1fb5b3f8af7
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,大门修当避,占在门胎神在房内北停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a99a7c-fea6-4aa3-821e-ca1881b869a1
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,鸡栖,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:4bc55cbd-24f5-44ec-bf79-10751a11aa24
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n建\n\n【胎神】\n占在门,床栖胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:48e2b4c4-8cb3-4f5b-859f-6c8df365d39b
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,碓须忌,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:13f1ed4e-4b82-41a6-a560-0548137dc65c
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,厕道莫修移,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:33d90235-baf4-44fa-9fbb-3d39cb4b861e
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,火炉休要动,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa5e115-c472-459e-96e2-d6f82860e804
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n定\n\n【胎神】\n房床若移整,大门修当避,占在门胎神在房内南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:eecf6e63-7837-4084-a60a-9bcdbbaf779c
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n执\n\n【胎神】\n占在门,鸡栖胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:27cf2e7e-1363-4e95-8364-d1bd52d81878
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,床栖,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:549d0402-81ad-4f7f-b6ca-7ade3c877524
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,碓须忌,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a80ad865-30ac-4dd0-8357-f48473c67ba7
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,厕道莫修移,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:abf0f0eb-267a-444b-ab8e-7b0d79a5054d
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n收\n\n【胎神】\n房床若移整,火炉休要动,占在门胎神在房内东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:14809cf7-9610-40b7-bd9d-fd35dc43f564
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n开\n\n【胎神】\n占在门,大门修当避胎神在外东北停留6天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+BEGIN:VEVENT
+UID:0bf55f03-b948-4632-b921-a8762c0bc5ab
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,鸡栖,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6136ab2f-5271-40ba-b249-012885e950b8
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n出行.上任.会友.上书.见工\n\n【忌】\n动土.开仓.嫁娶.纳采\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,床栖,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e3ac2b9b-4db8-4501-9747-541ae0f162d7
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,碓须忌,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5d315aa2-8dd0-4cb7-aae7-2fc058c7a06d
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n满\n\n【胎神】\n房床若移整,厕道莫修移,占在门胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0d3c5895-c9a8-47af-b31f-eeacf4e90cca
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n满\n\n【胎神】\n占在门,火炉休要动胎神在外东北停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:90fd1dbc-ff6f-4a73-bb2d-d4248868cd3d
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n平\n\n【胎神】\n碓磨莫移动,大门修当避,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e5b012b4-d174-4be6-a908-5ff4834785b6
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n定\n\n【胎神】\n厨灶莫相干,鸡栖,占在门胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:6a26a5f6-c1aa-4f3f-88b9-908af54a939d
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n执\n\n【胎神】\n仓库忌修弄,床栖,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:f5847b73-9bab-49b7-a777-b2b8333eb5d8
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n房床若移整,碓须忌,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0473dc1c-f347-4ebd-abbe-c1cc6e849780
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n危\n\n【胎神】\n占在门,厕道莫修移,厨灶莫相干胎神在外正东停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:176fb35d-5fe2-42b9-ac6b-318519b7a9a7
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n成\n\n【胎神】\n碓磨莫移动,火炉休要动,厨灶莫相干胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:80719b7f-c843-4b12-9c36-7d01ec2c739c
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n收\n\n【胎神】\n厨灶莫相干,大门修当避胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:3067fa5d-21b0-447f-9c4b-a0b3dfbbb0a5
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n开\n\n【胎神】\n仓库忌修弄,鸡栖,厨灶莫相干胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4224bb-2ff4-4e32-bc3c-1093f55c99a7
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n闭\n\n【胎神】\n房床若移整,床栖,厨灶莫相干胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:22f819f5-cf1b-43ff-9ac2-9c5772d5675d
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n建\n\n【胎神】\n占在门,碓须忌,厨灶莫相干胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d55da80d-f8d8-4f23-8a4f-c2d0d32fdc6e
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n除服.疗病.出行.拆卸.入宅\n\n【忌】\n求官.上任.开张.搬家.探病\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n除\n\n【胎神】\n碓磨莫移动,厕道莫修移,厨灶莫相干胎神在外东南停留6天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:0efe530f-af5f-4b4f-adc3-a26d1061f115
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n满\n\n【胎神】\n厨灶莫相干,火炉休要动胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:67281147-acef-4010-8314-84f99d6f87b7
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n平\n\n【胎神】\n仓库忌修弄,大门修当避,厨灶莫相干胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d0ae373e-16f7-47ca-9225-7b9d543295ce
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n交易.立券.会友.签约.纳畜\n\n【忌】\n种植.置业.卖田.掘井.造船\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n定\n\n【胎神】\n房床若移整,鸡栖,厨灶莫相干胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:55707fef-8c08-4656-babf-92e054ea6a32
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.求子.结婚.立约\n\n【忌】\n开市.交易.搬家.远行\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n执\n\n【胎神】\n占在门,床栖,厨灶莫相干胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:d054cf32-7b4e-40ec-af1c-01b6d11b96af
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值月破 大事不宜\n\n【忌】\n日值月破 大事不宜\n\n【神位】\n喜神：西北 福神：西南 财神：正东 阳贵：东北 阴贵：西南 \n\n【见神】\n破\n\n【胎神】\n碓磨莫移动,碓须忌,厨灶莫相干胎神在外正南停留5天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1e83a4eb-1e99-4eef-b818-cef4e1842c13
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n经营.交易.求官.纳畜.动土\n\n【忌】\n登高.行船.安床.入宅.博彩\n\n【神位】\n喜神：西南 福神：西北 财神：正东 阳贵：东北 阴贵：正南 \n\n【见神】\n危\n\n【胎神】\n厨灶莫相干,厕道莫修移胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8ff5c130-5639-40b5-b013-23deaf8be7e4
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.入学.开市.求医.成服\n\n【忌】\n词讼.安门.移徙\n\n【神位】\n喜神：正南 福神：东南 财神：正南 阳贵：正东 阴贵：东南 \n\n【见神】\n成\n\n【胎神】\n仓库忌修弄,火炉休要动,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:8ab3db18-06b0-46ce-9ba5-27d69e71aff6
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.求财.签约.嫁娶.订盟\n\n【忌】\n开市.安床.安葬.入宅.破土\n\n【神位】\n喜神：东南 福神：东北 财神：正南 阳贵：东南 阴贵：正东 \n\n【见神】\n收\n\n【胎神】\n房床若移整,大门修当避,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:1245fec8-b966-4f40-8ae2-f790c5380630
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n疗病.结婚.交易.入仓.求职\n\n【忌】\n安葬.动土.针灸\n\n【神位】\n喜神：东北 福神：正北 财神：东北 阳贵：西南 阴贵：东北 \n\n【见神】\n开\n\n【胎神】\n占在门,鸡栖,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6accbc-0199-4aa7-9672-a7b0e3eddbb7
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.交易.收财.安葬\n\n【忌】\n宴会.安床.出行.嫁娶.移徙\n\n【神位】\n喜神：西北 福神：西南 财神：东北 阳贵：西南 阴贵：正北 \n\n【见神】\n闭\n\n【胎神】\n碓磨莫移动,床栖,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:e9510cc2-a035-4611-b35c-711436170c68
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值岁破 大事不宜\n\n【忌】\n日值岁破 大事不宜\n\n【神位】\n喜神：西南 福神：西北 财神：正西 阳贵：正西 阴贵：西北 \n\n【见神】\n建\n\n【胎神】\n厨灶莫相干,碓须忌胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:82a59dc6-6dee-4ece-a2c4-3ab1c09b0476
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n日值杨公十三忌 大事不宜\n\n【忌】\n日值杨公十三忌 大事不宜\n\n【神位】\n喜神：正南 福神：东南 财神：正西 阳贵：西北 阴贵：正西 \n\n【见神】\n除\n\n【胎神】\n仓库忌修弄,厕道莫修移,厨灶莫相干胎神在外西南停留7天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:5c99f5ed-1ae6-4f46-9765-6eb0aaae5e2a
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祈福.祭祀.结亲.开市.交易\n\n【忌】\n服药.求医.栽种.动土.迁移\n\n【神位】\n喜神：东南 福神：东北 财神：正北 阳贵：东北 阴贵：西南 \n\n【见神】\n满\n\n【胎神】\n房床若移整,火炉休要动,厨灶莫相干胎神在外正南停留2天\n\n
+END:VEVENT
+BEGIN:VEVENT
+UID:a6356a75-dd8f-45c9-b227-342bb323ea30
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:📜每日黄历
+DESCRIPTION:【宜】\n祭祀.修填.涂泥.馀事勿取\n\n【忌】\n移徙.入宅.嫁娶.开市.安葬\n\n【神位】\n喜神：东北 福神：正北 财神：正北 阳贵：正北 阴贵：西南 \n\n【见神】\n平\n\n【胎神】\n占在门,大门修当避,厨灶莫相干胎神在外正南停留2天\n\n【来源】\niOS日历插件，来自公众号：《iOS同学》
+END:VEVENT
+END:VCALENDAR
